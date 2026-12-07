@@ -4,7 +4,10 @@ Eigene Lern-Website mit Erklärungen, interaktiven Bildern, Karteikarten, Quiz u
 
 ## Starten
 
-- **Einfach:** `index.html` doppelklicken – läuft direkt im Browser, ohne Internet und ohne Installation.
+- **Online / Handy:** https://leocrime271-create.github.io/lernseite/
+  iPhone: Link in **Safari** öffnen → **Teilen** (□↑) → **„Zum Home-Bildschirm“**. Danach startet sie wie eine App und funktioniert auch **offline**.
+- **Am PC:** `index.html` doppelklicken – läuft direkt im Browser, ohne Internet und ohne Installation.
+- **Updates:** Änderungen mit `git commit` + `git push` hochladen (vorher in `index.html` die `?v=`-Nummer und in `sw.js` die `CACHE`-Nummer erhöhen). Das Handy holt die neue Version beim übernächsten Öffnen.
 - Der Lernstand (gelesene Kapitel, Karteikarten, Quiz-Ergebnisse) und eigene Themen werden **im Browser** gespeichert.
 
 ## Was drin ist
